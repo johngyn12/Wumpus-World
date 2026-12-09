@@ -1,4 +1,3 @@
-Hien Long Nguyen
 # Wumpus World
 
 - Propositional knowledge base in CNF
@@ -16,3 +15,4 @@ Open a terminal and run the following command:
 ```
 python wumpus.py
 ```"# Wumpus-World" 
+"# Wumpus-World" 
